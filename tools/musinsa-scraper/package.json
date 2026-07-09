@@ -1,0 +1,16 @@
+{
+  "name": "musinsa-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "무신사 상품(썸네일/상세페이지/상품명/옵션) 스크래퍼 - Cafe24 이관용",
+  "scripts": {
+    "scrape": "node scrape.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.5"
+  }
+}
