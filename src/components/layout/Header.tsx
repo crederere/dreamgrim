@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const NAV_ITEMS = [
   { href: "/dream", label: "꿈 해몽" },
+  { href: "/tools/instagram", label: "인스타 저장" },
   { href: "/pricing", label: "요금제" },
   { href: "/#gallery", label: "갤러리" },
 ];
